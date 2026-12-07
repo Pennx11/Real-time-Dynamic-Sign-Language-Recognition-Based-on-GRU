@@ -54,7 +54,6 @@ sign_dynamic_mvp/
 └── models/              # 训练权重、标签映射和评估图片
 ```
 
-虚拟环境目录 `venv/` 已被 `.gitignore` 忽略，不会上传到 GitHub。
 
 ## 新设备部署
 
