@@ -1,0 +1,8 @@
+mediapipe
+opencv-python
+numpy
+torch
+scikit-learn
+matplotlib
+tqdm
+
