@@ -17,8 +17,8 @@ CLASSES = [
     "zaoshanghao",   # 早上好
     "wanshanghao",   # 晚上好
     "wanan",     # 晚安
-    "zaoan"     #早安
-    
+    "zaoan",     #早安
+    "cesuo", #厕所
 ]
 
 SEQ_LEN = 60          # 每段录制60帧

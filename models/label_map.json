@@ -1,11 +1,12 @@
 {
-  "duibuqi": 0,
-  "meiguanxi": 1,
-  "nihao": 2,
-  "wanan": 3,
-  "wanshanghao": 4,
-  "xiexie": 5,
-  "zaijian": 6,
-  "zaoan": 7,
-  "zaoshanghao": 8
+  "cesuo": 0,
+  "duibuqi": 1,
+  "meiguanxi": 2,
+  "nihao": 3,
+  "wanan": 4,
+  "wanshanghao": 5,
+  "xiexie": 6,
+  "zaijian": 7,
+  "zaoan": 8,
+  "zaoshanghao": 9
 }
