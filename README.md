@@ -60,8 +60,8 @@ sign_dynamic_mvp/
 ### 1. 克隆仓库
 
 ```powershell
-git clone https://github.com/Pennx11/你的仓库名.git
-cd 你的仓库名
+git clone https://github.com/Pennx11/Real-time-Dynamic-Sign-Language-Recognition-Based-on-GRU.git
+cd Real-time-Dynamic-Sign-Language-Recognition-Based-on-GRU
 ```
 
 ### 2. 创建并激活虚拟环境
